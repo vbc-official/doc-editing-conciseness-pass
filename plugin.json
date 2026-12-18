@@ -1,0 +1,17 @@
+{
+  "name": "doc-editing-conciseness-pass",
+  "displayName": "Line-Editing Drafts to Cut Fluff by 30% Without Losing Meaning (Biên tập rút gọn bản nháp 30% từ ngữ mà vẫn giữ nguyên ý nghĩa)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/doc-editing-conciseness-pass",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Line-Editing Drafts to Cut Fluff by 30% Without Losing Meaning | Biên tập rút gọn bản nháp 30% từ ngữ mà vẫn giữ nguyên ý nghĩa - Thực hiện biên tập từng dòng trên bản nháp dài dòng để",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply doc-editing-conciseness-pass (Biên tập rút gọn bản nháp 30% từ ngữ mà vẫn giữ nguyên ý nghĩa) to my current task",
+    "Validate inputs and checklist for doc-editing-conciseness-pass"
+  ]
+}
